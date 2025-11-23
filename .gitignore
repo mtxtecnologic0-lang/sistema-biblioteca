@@ -1,0 +1,47 @@
+# ===========================
+# LARAVEL BACKEND
+# ===========================
+/vendor/
+/node_modules/
+/.env
+/.env.backup
+/.phpunit.result.cache
+/public/hot
+/public/storage
+/storage/*.key
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# ===========================
+# REACT FRONTEND
+# ===========================
+biblioteca-frontend/node_modules/
+biblioteca-frontend/dist/
+biblioteca-frontend/.env
+biblioteca-frontend/.env.local
+biblioteca-frontend/.env.production
+biblioteca-frontend/build/
+
+# ===========================
+# IDEs y Editores
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ===========================
+# Sistema Operativo
+# ===========================
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
