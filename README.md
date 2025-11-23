@@ -35,7 +35,7 @@ Git
 
 ⚙️ Instalación
 1. Clonar el repositorio
-bashgit clone https://github.com/TU_USUARIO/biblioteca-app.git
+bashgit clone https://github.com/mtxtecnologic0-lang
 cd biblioteca-app
 2. Configurar el Backend (Laravel)
 bash# Instalar dependencias de PHP
